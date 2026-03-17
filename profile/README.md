@@ -9,7 +9,8 @@ This organization serves as the central platform for our internal applications, 
 ## 👥 Organization & Contacts
 
 **Organization Owners**  
-- Atilla Özyurt – [atilla.oezyurt@hm-pm.com](mailto:atilla.oezyurt@hm-pm.com)  
+- Atilla Özyurt – [atilla.oezyurt@hm-pm.com](mailto:atilla.oezyurt@hm-pm.com)
+- Markus Schätzle - [markus.schaetzle@hm-pm.com](mailto:markus.schaetzle@hm-pm.com)
 - Andreas Unselt – [andreas.unselt@hm-pm.com](mailto:andreas.unselt@hm-pm.com)
 
 If you have any questions regarding repository access, workflows, or onboarding, feel free to contact us.
