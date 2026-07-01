@@ -1,12 +1,9 @@
-![Logo](https://hm-pm.com/logo.png)
-
-# HMPM – Heimerle Meule Precious Metals
+<img src="https://hm-pm.com/logo.png" alt="Logo" width="350">
 
 Welcome to the official GitHub organization of **HMPM – Heimerle Meule Precious Metals**.
 
 This organization serves as the central platform for our internal applications, infrastructure as code, DevOps automation, and collaborative development across the HMPM Group.
-
----
+<hr style="border: 0; height: 2px; background-color: #213D77;">
 
 ## 👥 Organization & Contacts
 
