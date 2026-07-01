@@ -1,3 +1,5 @@
+![Logo](https://hm-pm.com/logo.png)
+
 # HMPM – Heimerle Meule Precious Metals
 
 Welcome to the official GitHub organization of **HMPM – Heimerle Meule Precious Metals**.
@@ -9,9 +11,11 @@ This organization serves as the central platform for our internal applications, 
 ## 👥 Organization & Contacts
 
 **Organization Owners**  
-- Atilla Özyurt – [atilla.oezyurt@hm-pm.com](mailto:atilla.oezyurt@hm-pm.com)
-- Markus Schätzle - [markus.schaetzle@hm-pm.com](mailto:markus.schaetzle@hm-pm.com)
-- Andreas Unselt – [andreas.unselt@hm-pm.com](mailto:andreas.unselt@hm-pm.com)
+<table>
+  <tr><td>Atilla &Ouml;zyurt</td><td><a href=mailto:atilla.oezyurt@hm-pm.com>atilla.oezyurt@hm-pm.com</a></td></tr>
+  <tr><td>Markus Sch&auml;tzle</td><td><a href=mailto:markus.schaetzle@hm-pm.com>markus.schaetzle@hm-pm.com</a></td></tr>
+  <tr><td>Andreas Unselt</td><td><a href=mailto:andreas.unselt@hm-pm.com>andreas.unselt@hm-pm.com</a></td></tr>
+</table>
 
 If you have any questions regarding repository access, workflows, or onboarding, feel free to contact us.
 
