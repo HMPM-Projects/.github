@@ -3,7 +3,7 @@
 Welcome to the official GitHub organization of **HMPM – Heimerle Meule Precious Metals**.
 
 This organization serves as the central platform for our internal applications, infrastructure as code, DevOps automation, and collaborative development across the HMPM Group.
-<hr style="border: 0; height: 2px; background-color: #213D77;">
+
 
 ## 👥 Organization & Contacts
 
@@ -16,7 +16,6 @@ This organization serves as the central platform for our internal applications, 
 
 If you have any questions regarding repository access, workflows, or onboarding, feel free to contact us.
 
----
 
 ## 🔐 Access & SCIM Integration
 
@@ -25,7 +24,6 @@ Access is governed by role-based group assignments (`az-rbac-github-*`) within o
 
 Please make sure your Azure account is correctly assigned to the appropriate team or application group to gain access.
 
----
 
 ## ✅ Guidelines
 
@@ -34,14 +32,9 @@ Please make sure your Azure account is correctly assigned to the appropriate tea
 - 🧪 **Testing & Deployment**: Code is tested in dev/stage environments before production rollout.
 - 📄 **Documentation**: Look for a `README.md` or `docs/` folder within each repository for more information.
 
----
-
 ## 🌐 Additional Information
 
 This GitHub organization is part of our digital strategy and will evolve continuously. We value collaboration, transparency, and secure development practices.
 
----
 
-**Last updated**: _February 2026_
-
----
+**Last updated**: _July 2026_
