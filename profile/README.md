@@ -1,8 +1,8 @@
 <img src="https://hm-pm.com/logo.png" alt="HMPM Logo" width="350">
-https://github.com/HMPM-Projects/.github/blob/main/profile/README.md
+
 Welcome to the official GitHub organization of **HMPM (Heimerle Meule Precious Metals)**.
 
-This organization is the central home for our internal applications, infrastructure as code, and developer platform automation across the HMPM Group.
+This organization is the central home for our internal applications, infrastructure as code, CI/CD pipelines, and developer platform automation across the HMPM Group.
 
 ## Organization & Contacts
 
@@ -18,27 +18,29 @@ If you have questions about repository access, onboarding, or platform workflows
 
 ## Access & SCIM Integration
 
-User accounts and team memberships are synchronized automatically via **Microsoft Entra ID (SCIM)**. Access is governed by role-based group assignments (`az-rbac-github-*`) in our Azure tenant.
+User accounts and team memberships are synchronized automatically via **Microsoft Entra ID (SCIM)**. Access to repositories and platform tools is governed by role-based group assignments (`az-rbac-github-*` and corresponding team groups) in our Azure tenant.
 
-Make sure your Entra ID account is assigned to the right team or application group to access the repositories you need.
+If you are missing access to a repository or team, please make sure your Entra ID account is assigned to the right group or contact one of the organization owners above.
 
-## Developer Platform & GitOps
+## Internal Developer Platform (Port.io)
 
-New services and routine day-2 operations on our development clusters run through our **Internal Developer Portal (Port.io)** instead of manual deployment work.
+We use **Port.io** as our central Internal Developer Portal so teams can ship and operate their services with as little friction as possible.
 
-- **Self-Service (Port.io):** Scaffold new services, deploy to development clusters, manage secrets, provision PostgreSQL databases, and run day-2 operations directly from the portal.
-- **GitOps Delivery:** Changes are built via GitHub Actions and rolled out continuously across `DEV`, `TST`, and `PROD` environments.
+- **Service Catalog & Ownership:** Every service is tracked in Port with clear team ownership, live deployment status, monitoring links, and quality scorecards.
+- **Self-Service on Development Clusters:** Teams can scaffold new services, deploy new image versions, adjust resources or replicas, manage configuration and encrypted secrets, provision PostgreSQL databases, and configure routing or service-to-service access directly from Port.
+- **GitOps Under the Hood:** Every self-service action triggers an automated GitHub workflow rather than manual cluster changes. Changes are versioned, auditable, and rolled out automatically. Many actions also support dry runs so you can preview changes before applying them.
+- **Guardrails & Approvals:** Self-service actions are scoped to each team's own services and restricted to development environments. Promotions to `TST` and `PROD`, as well as sensitive changes, always go through review and explicit approval.
 
-## Guidelines
+## How We Work & Guidelines
 
-- **Access Control:** All permissions are managed through Microsoft Entra ID groups.
-- **Pull Requests & Reviews:** Direct pushes to protected branches are disabled; pull requests and reviews are required for all changes.
-- **Code Quality & Security:** Automated checks and SonarCloud quality gates run via GitHub Actions. Never commit plaintext secrets to any repository; use Sealed Secrets or the Port.io secret workflow.
-- **Environments:** Changes are validated in `DEV` and `TST` before promoting to `PROD`.
-- **Documentation:** Check the `README.md` or `docs/` folder inside each repository, as well as our internal platform documentation in Microsoft Loop.
+- **Pull Requests & Code Review:** Direct pushes to protected branches are disabled. All changes go through pull requests and peer review.
+- **CI/CD & Quality Gates:** Builds, automated tests, and SonarCloud quality checks run via GitHub Actions. Keep builds green before requesting a merge.
+- **Secrets & Security:** Never commit plaintext secrets, tokens, or passwords to any repository. Use our secret management workflows in Port.io or encrypted Sealed Secrets instead.
+- **Staged Rollouts:** Changes are developed and tested in `DEV`, validated in `TST`, and only then promoted to `PROD`.
+- **Documentation:** Keep a clear `README.md` (and `docs/` folder where helpful) in every repository. General platform guides, onboarding instructions, and Port.io documentation are maintained in our internal Microsoft Loop workspace.
 
 ## Additional Information
 
-This organization is part of our ongoing digital platform strategy. We value clear ownership, automation, and secure engineering practices.
+This organization is part of our ongoing digital platform strategy and evolves continuously. We value clear ownership, automation, transparency, and secure engineering practices.
 
 **Last updated:** _December 2026_
